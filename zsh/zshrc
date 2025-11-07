@@ -1,0 +1,31 @@
+
+export PATH=$PATH:/Users/priyanshu/.spicetify
+export PATH="/opt/homebrew/bin:$PATH"
+source $HOMEBREW_PREFIX/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+export PATH=$HOME/go/bin:$PATH
+source $HOMEBREW_PREFIX/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+eval "$(starship init zsh)"
+alias g="git"
+alias gs="git status"
+alias gst="git status -sb"
+alias gl="git log"
+alias ga="git add"
+alias gaa="git add -A"
+alias gal="git add ."
+alias gall="git add ."
+alias gca="git commit -a"
+alias gc="git commit -m"
+alias gcot="git checkout"
+alias gchekout="git checkout"
+alias gco="git checkout"
+alias gcb="git checkout -b"
+alias gb="git branch"
+alias gpo="git push origin"
+alias gpl="git pull origin"
+alias gd="git diff"
+alias gclean="git reset --hard && git clean -df"
+alias gundo="git reset --soft HEAD~1"
+alias gchckout="git checkout"
+alias gckout="git checkout"
+alias gsh='git stash'
+alias gw='git whatchanged'
